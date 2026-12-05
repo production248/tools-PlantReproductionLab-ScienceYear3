@@ -1,0 +1,1722 @@
+{
+  "date": "2026-12-05",
+  "method": "Native collar registration, 4-pixel local edge decontamination with protected pale seeds/flowers/glass; source-sheet recovery for complete water spinach seedling.",
+  "assets": [
+    {
+      "key": "chilli/mother",
+      "width": 463,
+      "height": 681,
+      "sourceSheet": "chilli-reproduction-assets.jpg",
+      "bounds": [
+        69,
+        49,
+        463,
+        681
+      ],
+      "junction": [
+        225.5,
+        501.00000000000006
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        457,
+        676
+      ],
+      "original": "assets/plants/chilli/mother.png",
+      "originalSha256": "eba8ed94afb0109d813b2e9c5b5fa28fd0ac831e14388bbf17f1ccb6fc864c4c",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/mother.png",
+          "sha256": "384dad9e4f23bb26fe96dc75c7754438714d2f1c7dbacfc7b11e2c0d0fd30953"
+        }
+      ]
+    },
+    {
+      "key": "chilli/fruit",
+      "width": 218,
+      "height": 506,
+      "sourceSheet": "chilli-reproduction-assets.jpg",
+      "bounds": [
+        550,
+        131,
+        218,
+        506
+      ],
+      "junction": [
+        109,
+        506
+      ],
+      "visibleBounds": [
+        2,
+        5,
+        212,
+        501
+      ],
+      "original": "assets/plants/chilli/fruit.png",
+      "originalSha256": "51c60b114968a18b7b5edd46ef6dc3d2a11c49427f25f37168532851f1c4bdcd",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/fruit.png",
+          "sha256": "e8f0d4b5858df2f359175963984c8d79aa47b7ba48a8714cc4024e44d44f47c6"
+        }
+      ]
+    },
+    {
+      "key": "chilli/fruit-open",
+      "width": 217,
+      "height": 506,
+      "sourceSheet": "chilli-reproduction-assets.jpg",
+      "bounds": [
+        809,
+        131,
+        217,
+        506
+      ],
+      "junction": [
+        108.5,
+        506
+      ],
+      "visibleBounds": [
+        3,
+        5,
+        211,
+        500
+      ],
+      "original": "assets/plants/chilli/fruit-open.png",
+      "originalSha256": "a897bcd6cf5991edfb731074008d7709364a28f51f6e0a6421fe4a0e8b63f4fe",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/fruit-open.png",
+          "sha256": "2b5d5a9e5c09771a1a091db7a0e5215a9a33fcb29bedbf38aedd3865b4206872"
+        }
+      ]
+    },
+    {
+      "key": "chilli/seeds",
+      "width": 202,
+      "height": 211,
+      "sourceSheet": "chilli-reproduction-assets.jpg",
+      "bounds": [
+        1100,
+        286,
+        202,
+        211
+      ],
+      "junction": [
+        101,
+        211
+      ],
+      "visibleBounds": [
+        1,
+        4,
+        197,
+        206
+      ],
+      "original": "assets/plants/chilli/seeds.png",
+      "originalSha256": "08d92c6a0ebbf99f6092b09771f8b658c6b55b02fd102721f1af0a5932de0574",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/seeds.png",
+          "sha256": "c80bb9381b5c59d74d728943e0260752faa9f177bc697e23b228b40f7e76fc3c"
+        }
+      ]
+    },
+    {
+      "key": "chilli/seed",
+      "width": 65,
+      "height": 81,
+      "sourceSheet": "chilli-growth-stages.jpg",
+      "bounds": [
+        63,
+        343,
+        65,
+        81
+      ],
+      "junction": [
+        32.5,
+        81
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        60,
+        76
+      ],
+      "original": "assets/plants/chilli/seed.png",
+      "originalSha256": "2df2423fd405a6614a7198c6387f94028c9af9aed395500451682d0735f6d361",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/seed.png",
+          "sha256": "fc3019abeabd3b412ae57c617392ae1aca8c7a8506edd3ea82ac98933b26e3c0"
+        }
+      ]
+    },
+    {
+      "key": "chilli/germinated",
+      "width": 65,
+      "height": 121,
+      "sourceSheet": "chilli-growth-stages.jpg",
+      "bounds": [
+        206,
+        343,
+        65,
+        121
+      ],
+      "junction": [
+        34,
+        67
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        60,
+        116
+      ],
+      "original": "assets/plants/chilli/germinated.png",
+      "originalSha256": "8a29f29d390014d2e4df61ad9211bd76760a9ebcb73dc5563dddfe8dc803182e",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/germinated.png",
+          "sha256": "b30040a9b7b867aa2a25e54e6638419f6b37a86de8bc6a4088806e2609a1615c"
+        }
+      ]
+    },
+    {
+      "key": "chilli/seedling",
+      "width": 135,
+      "height": 232,
+      "sourceSheet": "chilli-growth-stages.jpg",
+      "bounds": [
+        330,
+        334,
+        135,
+        232
+      ],
+      "junction": [
+        72.5,
+        142
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        130,
+        227
+      ],
+      "original": "assets/plants/chilli/seedling.png",
+      "originalSha256": "ccc37abb1ee58ec580291833d61183f85e54f6e898f0571f3dba82ab0eeb3311",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/seedling.png",
+          "sha256": "8b347beb585e1fe251862ce3b021c5b19e2c1d256f174cce443f59e080bab55c"
+        }
+      ]
+    },
+    {
+      "key": "chilli/young",
+      "width": 183,
+      "height": 395,
+      "sourceSheet": "chilli-growth-stages.jpg",
+      "bounds": [
+        500,
+        236,
+        183,
+        395
+      ],
+      "junction": [
+        99.5,
+        265
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        176,
+        390
+      ],
+      "original": "assets/plants/chilli/young.png",
+      "originalSha256": "ee206e284e5be863dd3b2e99e91ddadc81b3d128222b93569c1f37e49107229f",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/young.png",
+          "sha256": "3a02641a5cfba8127f2e3823d2318a2538c78960d054c3e2d2ef04c0bab9a586"
+        }
+      ]
+    },
+    {
+      "key": "chilli/flowering",
+      "width": 330,
+      "height": 511,
+      "sourceSheet": "chilli-growth-stages.jpg",
+      "bounds": [
+        690,
+        147,
+        330,
+        511
+      ],
+      "junction": [
+        170.5,
+        368
+      ],
+      "visibleBounds": [
+        2,
+        6,
+        329,
+        506
+      ],
+      "original": "assets/plants/chilli/flowering.png",
+      "originalSha256": "c8cce70116b6c3314bf850b463ca46360faa21ae637e3ab850cb0af2acc7044f",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/flowering.png",
+          "sha256": "d9074db8258a7c904654fe6eb6c877cd78740a42b8cff8a8622150eeb9330873"
+        }
+      ]
+    },
+    {
+      "key": "chilli/fruiting",
+      "width": 350,
+      "height": 546,
+      "sourceSheet": "chilli-growth-stages.jpg",
+      "bounds": [
+        1020,
+        113,
+        350,
+        546
+      ],
+      "junction": [
+        172,
+        406
+      ],
+      "visibleBounds": [
+        2,
+        6,
+        349,
+        541
+      ],
+      "original": "assets/plants/chilli/fruiting.png",
+      "originalSha256": "81c4ed0f4175ebce7914043c5a9ad2db0a31f06f6285c2b9fbff5a5797e7bbe7",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/chilli/fruiting.png",
+          "sha256": "f0321d524d45edfa56250899614d9d5bdf422fc85a12a66a8d1c33189e4fea93"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/mother",
+      "width": 452,
+      "height": 685,
+      "sourceSheet": "hibiscus-assets.jpg",
+      "bounds": [
+        41,
+        47,
+        452,
+        685
+      ],
+      "junction": [
+        245.5,
+        503
+      ],
+      "visibleBounds": [
+        5,
+        6,
+        446,
+        678
+      ],
+      "original": "assets/plants/hibiscus/mother.png",
+      "originalSha256": "442eee0d9efa6449ef000c875806bf50eff20634e7c026a67bfd103cef6891fe",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/mother.png",
+          "sha256": "c216951d46c286b946b18245ba0b664f938dc6c21c647d34463b9ecc1be8d6e3"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/branch",
+      "width": 270,
+      "height": 547,
+      "sourceSheet": "hibiscus-assets.jpg",
+      "bounds": [
+        517,
+        111,
+        270,
+        547
+      ],
+      "junction": [
+        48,
+        539
+      ],
+      "visibleBounds": [
+        5,
+        6,
+        265,
+        542
+      ],
+      "original": "assets/plants/hibiscus/branch.png",
+      "originalSha256": "9c79dfb7aeaa41a91318f5548eb991fa96aeae133e6f66f309503cc57d394ea1",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/branch.png",
+          "sha256": "1d4c0a9bdbbc929927a2fd1cc64f93ba4215a46cf89d50744b1a4ea32212632d"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/cutting",
+      "width": 257,
+      "height": 512,
+      "sourceSheet": "hibiscus-assets.jpg",
+      "bounds": [
+        804,
+        132,
+        257,
+        512
+      ],
+      "junction": [
+        94.5,
+        508
+      ],
+      "visibleBounds": [
+        6,
+        5,
+        252,
+        507
+      ],
+      "original": "assets/plants/hibiscus/cutting.png",
+      "originalSha256": "b1af52c9bed30c192f6e222d2f79ed67d8b6db8d21d615ae3c70ccde86144336",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/cutting.png",
+          "sha256": "2bfcc98636ecc9ee8c83bd6e6a4888949c7fc07bc0ad66f073ebe5066d589cc1"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/rooted",
+      "width": 245,
+      "height": 515,
+      "sourceSheet": "hibiscus-assets.jpg",
+      "bounds": [
+        1091,
+        132,
+        245,
+        515
+      ],
+      "junction": [
+        97,
+        415
+      ],
+      "visibleBounds": [
+        0,
+        5,
+        239,
+        509
+      ],
+      "original": "assets/plants/hibiscus/rooted.png",
+      "originalSha256": "3bb6bd268ff5a1a28765a4fc3094c5fd0d9aeab807df46fc7db76dd62c624bb6",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/rooted.png",
+          "sha256": "0bfe4ef9b8e5e2fbbda547fb3ad31308968c8350bd44972932ac132cde5ce5b1"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/pod",
+      "width": 287,
+      "height": 426,
+      "sourceSheet": "hibiscus-seed-assets.jpg",
+      "bounds": [
+        64,
+        188,
+        287,
+        426
+      ],
+      "junction": [
+        143.5,
+        426
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        281,
+        421
+      ],
+      "original": "assets/plants/hibiscus/pod.png",
+      "originalSha256": "f11234b553aaeb3f14d762ecb9cc1a97a8ab4202612b7bd2cf9c3146af7651c4",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/pod.png",
+          "sha256": "cc505bea1729dc2b80b52556c102c7e7d65734c346436a82765fb5ac53bdb88b"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/pod-open",
+      "width": 301,
+      "height": 428,
+      "sourceSheet": "hibiscus-seed-assets.jpg",
+      "bounds": [
+        403,
+        181,
+        301,
+        428
+      ],
+      "junction": [
+        150.5,
+        428
+      ],
+      "visibleBounds": [
+        6,
+        4,
+        295,
+        423
+      ],
+      "original": "assets/plants/hibiscus/pod-open.png",
+      "originalSha256": "4f29db8cb08ce62b9befe899f3fcb9cdda53284a467657b657ffff340109b0ff",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/pod-open.png",
+          "sha256": "bc33c7f6dc93e9fd23051812fb06f5e2fefb542f8efbf7a39390fbc4b674c795"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/seeds",
+      "width": 243,
+      "height": 266,
+      "sourceSheet": "hibiscus-seed-assets.jpg",
+      "bounds": [
+        770,
+        260,
+        243,
+        266
+      ],
+      "junction": [
+        121.5,
+        266
+      ],
+      "visibleBounds": [
+        1,
+        4,
+        237,
+        261
+      ],
+      "original": "assets/plants/hibiscus/seeds.png",
+      "originalSha256": "3492a40c882a749f511bbc2962704a63be574ad65a566ad573f0e4c6326872f6",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/seeds.png",
+          "sha256": "1d0636041f7470d132b5680c4e556c3cba763b4f6d93149fc11adf7ec007c4a7"
+        }
+      ]
+    },
+    {
+      "key": "hibiscus/seedling",
+      "width": 286,
+      "height": 614,
+      "sourceSheet": "hibiscus-seed-assets.jpg",
+      "bounds": [
+        1047,
+        96,
+        286,
+        614
+      ],
+      "junction": [
+        156,
+        440
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        280,
+        608
+      ],
+      "original": "assets/plants/hibiscus/seedling.png",
+      "originalSha256": "7e3f89fdc6824c0e664825a174aecf0f67247c690de24a95e7f9d346725ae96e",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/hibiscus/seedling.png",
+          "sha256": "b44c71ca28b5219150d6118231b74034f582ae2d4314bc6da34b9089d632e76f"
+        }
+      ]
+    },
+    {
+      "key": "snake-plant/mother",
+      "width": 397,
+      "height": 694,
+      "sourceSheet": "snake-plant-assets.jpg",
+      "bounds": [
+        47,
+        35,
+        397,
+        694
+      ],
+      "junction": [
+        173.5,
+        535
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        392,
+        689
+      ],
+      "original": "assets/plants/snake-plant/mother.png",
+      "originalSha256": "5674f6a11e232d729cbc16fe205eaffaa95cdc8906bac7ce62a3569544363995",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/snake-plant/mother.png",
+          "sha256": "df20ff95b71c7d6378362369a22c847bc4d26c78f8d4bee5a74ea09dc49aa2f1"
+        }
+      ]
+    },
+    {
+      "key": "snake-plant/leaf",
+      "width": 109,
+      "height": 497,
+      "sourceSheet": "snake-plant-assets.jpg",
+      "bounds": [
+        476,
+        122,
+        109,
+        497
+      ],
+      "junction": [
+        29.5,
+        497
+      ],
+      "visibleBounds": [
+        0,
+        4,
+        103,
+        492
+      ],
+      "original": "assets/plants/snake-plant/leaf.png",
+      "originalSha256": "c8c5857d3f96d4bf552305e3a098358299d29fcf25dba78d99b1dbc9c739d8a3",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/snake-plant/leaf.png",
+          "sha256": "e945b0bba111d803b59fe15b4c998fde21d0b5b422cf63592b36d46a6ff04e24"
+        }
+      ]
+    },
+    {
+      "key": "snake-plant/rooted",
+      "width": 117,
+      "height": 529,
+      "sourceSheet": "snake-plant-assets.jpg",
+      "bounds": [
+        678,
+        121,
+        117,
+        529
+      ],
+      "junction": [
+        58,
+        479
+      ],
+      "visibleBounds": [
+        6,
+        5,
+        111,
+        524
+      ],
+      "original": "assets/plants/snake-plant/rooted.png",
+      "originalSha256": "d88de82f9df61a0bb5d0255ae9240a4d390230098e44d1bd41f4619328620d9a",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/snake-plant/rooted.png",
+          "sha256": "5126e99fa409163fe5ae526600b74c3114d7f497e385d663c29dbaaa1d59347f"
+        }
+      ]
+    },
+    {
+      "key": "snake-plant/budding",
+      "width": 127,
+      "height": 537,
+      "sourceSheet": "snake-plant-assets.jpg",
+      "bounds": [
+        889,
+        120,
+        127,
+        537
+      ],
+      "junction": [
+        59.5,
+        479
+      ],
+      "visibleBounds": [
+        4,
+        6,
+        122,
+        532
+      ],
+      "original": "assets/plants/snake-plant/budding.png",
+      "originalSha256": "7ea09d1ffb374c6b10b93a634ee2dc3d5727a4bb85f45087e38a9456ad1abdae",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/snake-plant/budding.png",
+          "sha256": "21f94fdb2116ce48ce8246a431b1126d7311e531a8c9ca0471039c6391ece011"
+        }
+      ]
+    },
+    {
+      "key": "snake-plant/young",
+      "width": 270,
+      "height": 553,
+      "sourceSheet": "snake-plant-assets.jpg",
+      "bounds": [
+        1066,
+        132,
+        270,
+        553
+      ],
+      "junction": [
+        128,
+        380
+      ],
+      "visibleBounds": [
+        5,
+        4,
+        264,
+        547
+      ],
+      "original": "assets/plants/snake-plant/young.png",
+      "originalSha256": "7d503020b60be940bd074252c9f239ab7c6070ce64a23d9f221c9802995a9969",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/snake-plant/young.png",
+          "sha256": "35da5f3dc8732d4e527299ceb8b0e3f31993772fe5b0d907faae45fdb529e71f"
+        }
+      ]
+    },
+    {
+      "key": "potato/tuber",
+      "width": 188,
+      "height": 271,
+      "sourceSheet": "potato-assets.jpg",
+      "bounds": [
+        34,
+        360,
+        188,
+        271
+      ],
+      "junction": [
+        93,
+        250
+      ],
+      "visibleBounds": [
+        5,
+        6,
+        183,
+        266
+      ],
+      "original": "assets/plants/potato/tuber.png",
+      "originalSha256": "ab2b76df815dc8570c0f02f4dbb658461cb270b03b646a38955d3f9fe4e4923f",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/potato/tuber.png",
+          "sha256": "efaa73807260bd5e75eb986c6e853704898b3387f66730cf0c16521a30ef6880"
+        }
+      ]
+    },
+    {
+      "key": "potato/eyes",
+      "width": 189,
+      "height": 281,
+      "sourceSheet": "potato-assets.jpg",
+      "bounds": [
+        265,
+        349,
+        189,
+        281
+      ],
+      "junction": [
+        93.5,
+        266
+      ],
+      "visibleBounds": [
+        0,
+        5,
+        182,
+        276
+      ],
+      "original": "assets/plants/potato/eyes.png",
+      "originalSha256": "6cf2a1b0112d80f0b452c360421b190c98df0a863f70150c90203e0d18dc7342",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/potato/eyes.png",
+          "sha256": "6a0140a5224f10b4b0d8446d604df00373b36b7574e834d3a0ab972f3283dcdc"
+        }
+      ]
+    },
+    {
+      "key": "potato/sprouting",
+      "width": 179,
+      "height": 505,
+      "sourceSheet": "potato-assets.jpg",
+      "bounds": [
+        505,
+        120,
+        179,
+        505
+      ],
+      "junction": [
+        95.5,
+        242
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        174,
+        500
+      ],
+      "original": "assets/plants/potato/sprouting.png",
+      "originalSha256": "96cefff53c7c21e688d8576aef6c759af5fd84bfcca5ea3f813b4e1b36d27858",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/potato/sprouting.png",
+          "sha256": "6947107838b60c4af131ba04e78c516de7602d876d573fb2a8350a4cc32fa22f"
+        }
+      ]
+    },
+    {
+      "key": "potato/young",
+      "width": 274,
+      "height": 566,
+      "sourceSheet": "potato-assets.jpg",
+      "bounds": [
+        695,
+        104,
+        274,
+        566
+      ],
+      "junction": [
+        133,
+        301
+      ],
+      "visibleBounds": [
+        0,
+        6,
+        268,
+        561
+      ],
+      "original": "assets/plants/potato/young.png",
+      "originalSha256": "6de1a56c3716e150f4c9a985d534a6cfe85618841ebdf0ee184a350b9f434d3f",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/potato/young.png",
+          "sha256": "c0c6b9975234ff30e45bd9395bfa205e7323ab78d0a9cae242de6abc78d240f2"
+        }
+      ]
+    },
+    {
+      "key": "potato/mature",
+      "width": 414,
+      "height": 585,
+      "sourceSheet": "potato-assets.jpg",
+      "bounds": [
+        935,
+        85,
+        414,
+        585
+      ],
+      "junction": [
+        220,
+        412.00000000000006
+      ],
+      "visibleBounds": [
+        3,
+        4,
+        408,
+        584
+      ],
+      "original": "assets/plants/potato/mature.png",
+      "originalSha256": "98b411de02fe95b243e4359e8b41fd56844fa4d85a7fda5f889e92a84bdb8be3",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/potato/mature.png",
+          "sha256": "5d0ca431f0f5aeed40eddff81490f4a722be56f9a96fa64f4c5c5de82fb61bf7"
+        }
+      ]
+    },
+    {
+      "key": "banana/mother",
+      "width": 490,
+      "height": 736,
+      "sourceSheet": "banana-assets.jpg",
+      "bounds": [
+        35,
+        19,
+        490,
+        736
+      ],
+      "junction": [
+        274.5,
+        591
+      ],
+      "visibleBounds": [
+        5,
+        4,
+        489,
+        731
+      ],
+      "original": "assets/plants/banana/mother.png",
+      "originalSha256": "3ba16272b6f9836d6ba4e99a24d674234ac08015bfde73ee90abf449521d2d37",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/banana/mother.png",
+          "sha256": "581405e05a85406ac00f04d26bb9e1a1c63c38daa630b2f1a7f0e80116992de9"
+        }
+      ]
+    },
+    {
+      "key": "banana/sucker",
+      "width": 129,
+      "height": 351,
+      "sourceSheet": "banana-assets.jpg",
+      "bounds": [
+        519,
+        352,
+        129,
+        351
+      ],
+      "junction": [
+        64.5,
+        245
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        127,
+        346
+      ],
+      "original": "assets/plants/banana/sucker.png",
+      "originalSha256": "a215e1a944ed2cdbe833f193090192f32693cda63032fb4e376dd906ed764f4c",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/banana/sucker.png",
+          "sha256": "9a7c9ea115ac6c71560a014ad8c2328a20e0cf441dcac809dbe315391c3faf59"
+        }
+      ]
+    },
+    {
+      "key": "banana/young",
+      "width": 298,
+      "height": 477,
+      "sourceSheet": "banana-assets.jpg",
+      "bounds": [
+        661,
+        242,
+        298,
+        477
+      ],
+      "junction": [
+        138.5,
+        330
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        297,
+        472
+      ],
+      "original": "assets/plants/banana/young.png",
+      "originalSha256": "d337885a9e3ac93c3afe2b2d6eb0de67ab4c220cf1ff8da5b56a1efa2f5e4a35",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/banana/young.png",
+          "sha256": "83ca5b5b61f1367a81d2a10c3a7af8b1a33194232f35cee5312a4247f67e5451"
+        }
+      ]
+    },
+    {
+      "key": "banana/mature",
+      "width": 446,
+      "height": 734,
+      "sourceSheet": "banana-assets.jpg",
+      "bounds": [
+        900,
+        20,
+        446,
+        734
+      ],
+      "junction": [
+        238.5,
+        570
+      ],
+      "visibleBounds": [
+        0,
+        4,
+        441,
+        729
+      ],
+      "original": "assets/plants/banana/mature.png",
+      "originalSha256": "97f034759c27ccf361e296c289777a524eb86d8fd6ab5930844aee303271bb32",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/banana/mature.png",
+          "sha256": "d89eb43bd1ad5412e24218ee8d7a2b5e556c5611a401b15fadc0583cb63f7101"
+        }
+      ]
+    },
+    {
+      "key": "fern/mother",
+      "width": 573,
+      "height": 653,
+      "sourceSheet": "fern-assets.jpg",
+      "bounds": [
+        17,
+        62,
+        573,
+        653
+      ],
+      "junction": [
+        328,
+        450
+      ],
+      "visibleBounds": [
+        5,
+        4,
+        572,
+        648
+      ],
+      "original": "assets/plants/fern/mother.png",
+      "originalSha256": "5f6e8024a3586ff69da7704f6eb0ee790696e21bc71d513d6952bb94f7c684fe",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/fern/mother.png",
+          "sha256": "b371787f86d9b416aa20de7496bebebc7a7c2531dd82459f6b9c08b816f2d29c"
+        }
+      ]
+    },
+    {
+      "key": "fern/frond",
+      "width": 203,
+      "height": 600,
+      "sourceSheet": "fern-assets.jpg",
+      "bounds": [
+        575,
+        76,
+        203,
+        600
+      ],
+      "junction": [
+        101.5,
+        600
+      ],
+      "visibleBounds": [
+        0,
+        5,
+        197,
+        595
+      ],
+      "original": "assets/plants/fern/frond.png",
+      "originalSha256": "ab9aafe762b69cb3a0d3627e1d4c6f3da186ba11958bbfa53ad81088bebb56f6",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/fern/frond.png",
+          "sha256": "0f3c757e47d53bcaa70e6664dac6d6548cbe9117509aa85ac99d5a781e865723"
+        }
+      ]
+    },
+    {
+      "key": "fern/sporangia",
+      "width": 175,
+      "height": 137,
+      "sourceSheet": "fern-assets.jpg",
+      "bounds": [
+        816,
+        299,
+        175,
+        137
+      ],
+      "junction": [
+        87.5,
+        137
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        174,
+        132
+      ],
+      "original": "assets/plants/fern/sporangia.png",
+      "originalSha256": "6928739af0b2c4431361520af2dd80477e31636671ff58c774915d99cb33936c",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/fern/sporangia.png",
+          "sha256": "2039ac4324604b2bbef164eeae100e6b3ffb35c263f3190dc899c242453cf22c"
+        }
+      ]
+    },
+    {
+      "key": "fern/prothallus",
+      "width": 212,
+      "height": 179,
+      "sourceSheet": "fern-assets.jpg",
+      "bounds": [
+        825,
+        505,
+        212,
+        179
+      ],
+      "junction": [
+        101,
+        88
+      ],
+      "visibleBounds": [
+        1,
+        5,
+        206,
+        175
+      ],
+      "original": "assets/plants/fern/prothallus.png",
+      "originalSha256": "017e460adc078bb16feb75ccecd3cf8dbdedb4e72a611d9ddeee49fcb999261e",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/fern/prothallus.png",
+          "sha256": "a45574f01982f1f65e5226de8ed3da3a19b51ea5c0dfdc0fbc085ec95e1fdcbc"
+        },
+        {
+          "role": "surface",
+          "path": "assets/refined/plants/fern/prothallus-surface.png",
+          "sha256": "f876844b54f99ec60923a778e31e5f6f2730edcc3cc69553142e15d73b80d86f"
+        },
+        {
+          "role": "rhizoids",
+          "path": "assets/refined/plants/fern/prothallus-rhizoids.png",
+          "sha256": "04b945e129fb487d65864ac8024e8d4d12f6837fdeced657b7573987ba27b43f"
+        }
+      ]
+    },
+    {
+      "key": "fern/young",
+      "width": 286,
+      "height": 411,
+      "sourceSheet": "fern-assets.jpg",
+      "bounds": [
+        1065,
+        281,
+        286,
+        411
+      ],
+      "junction": [
+        131.5,
+        285
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        280,
+        406
+      ],
+      "original": "assets/plants/fern/young.png",
+      "originalSha256": "7b4bb4e4d110f259cac02e4e2010e8a4dc9d6c167ff70f6562aa809f0e5d014d",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/fern/young.png",
+          "sha256": "4d48fd96f6bb421c0defcb77754e181d0e6d71ca97d11c71bca3171b436e691f"
+        }
+      ]
+    },
+    {
+      "key": "water-spinach/mother",
+      "width": 599,
+      "height": 648,
+      "sourceSheet": "water-spinach-assets.jpg",
+      "bounds": [
+        32,
+        70,
+        599,
+        648
+      ],
+      "junction": [
+        285.5,
+        470
+      ],
+      "visibleBounds": [
+        5,
+        4,
+        594,
+        643
+      ],
+      "original": "assets/plants/water-spinach/mother.png",
+      "originalSha256": "8e49d0599a2637eed36132c030105ad57319251cff7e8347e6435f8289c6314d",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/water-spinach/mother.png",
+          "sha256": "21940d03a258ea85be5bc31eb01c840a18d7f27b57b55003af9095c77601aeab"
+        }
+      ]
+    },
+    {
+      "key": "water-spinach/seeds",
+      "width": 131,
+      "height": 119,
+      "sourceSheet": "water-spinach-assets.jpg",
+      "bounds": [
+        508,
+        516,
+        131,
+        119
+      ],
+      "junction": [
+        65.5,
+        119
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        130,
+        113
+      ],
+      "original": "assets/plants/water-spinach/seeds.png",
+      "originalSha256": "47ea351f3696a7c87b96a68b8884f0caa4702957bea1f64c36516230e8f5fa57",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/water-spinach/seeds.png",
+          "sha256": "dc7ab833a49d02db3f02da8256463ed0b05d2bf1d9716796d329ce91d66187f6"
+        }
+      ]
+    },
+    {
+      "key": "water-spinach/seedling",
+      "width": 221,
+      "height": 342,
+      "sourceSheet": "water-spinach-assets.jpg",
+      "bounds": [
+        630,
+        344,
+        221,
+        342
+      ],
+      "junction": [
+        120,
+        204
+      ],
+      "visibleBounds": [
+        13,
+        11,
+        210,
+        332
+      ],
+      "previousCrop": "assets/plants/water-spinach/seedling.png",
+      "original": "assets/plants/water-spinach/seedling-full.png",
+      "originalSha256": "0ffd06a50a280768ed17af6a5930a1580b14a8a5db433cbcf397cd8877c44275",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/water-spinach/seedling-full.png",
+          "sha256": "7cea302bf956b03dfa27e887a5ab537b0638c2793fdf1eef7c8be1c2e02a2a5c"
+        }
+      ]
+    },
+    {
+      "key": "water-spinach/cutting",
+      "width": 283,
+      "height": 513,
+      "sourceSheet": "water-spinach-assets.jpg",
+      "bounds": [
+        803,
+        157,
+        283,
+        513
+      ],
+      "junction": [
+        197,
+        493
+      ],
+      "visibleBounds": [
+        0,
+        5,
+        282,
+        508
+      ],
+      "original": "assets/plants/water-spinach/cutting.png",
+      "originalSha256": "5bf5f384a02a4c3e02183f9aa6d159beab2799d2d0305245bc3490225714926a",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/water-spinach/cutting.png",
+          "sha256": "005d30bb13878b676e4ab8b24f3e876fc9b91fcb03b0bb0f072eb66e2a04b6c8"
+        }
+      ]
+    },
+    {
+      "key": "water-spinach/rooted",
+      "width": 271,
+      "height": 513,
+      "sourceSheet": "water-spinach-assets.jpg",
+      "bounds": [
+        1080,
+        157,
+        271,
+        513
+      ],
+      "junction": [
+        140.5,
+        418
+      ],
+      "visibleBounds": [
+        0,
+        5,
+        265,
+        507
+      ],
+      "original": "assets/plants/water-spinach/rooted.png",
+      "originalSha256": "a716d385fe9ad7305017bd6680b03954fb2cd5abdbba6156b74f7973633b722e",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/water-spinach/rooted.png",
+          "sha256": "7e135ec9bd794c2b79c727bcfc586b4b8f47f595abb8bbc1fedc5ff6c0165f21"
+        }
+      ]
+    },
+    {
+      "key": "onion/mother",
+      "width": 431,
+      "height": 740,
+      "sourceSheet": "onion-assets.jpg",
+      "bounds": [
+        40,
+        14,
+        431,
+        740
+      ],
+      "junction": [
+        232,
+        447.00000000000006
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        426,
+        739
+      ],
+      "original": "assets/plants/onion/mother.png",
+      "originalSha256": "9e2ae5645f8d0e8f085295e08b46ac8646fcc0c86b3056717050183298d37012",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/onion/mother.png",
+          "sha256": "d1d68bc334af0279e62cfc5cf77ba8ed03250823aaa87e622d0c155d818608d2"
+        }
+      ]
+    },
+    {
+      "key": "onion/seeds",
+      "width": 116,
+      "height": 103,
+      "sourceSheet": "onion-assets.jpg",
+      "bounds": [
+        511,
+        520,
+        116,
+        103
+      ],
+      "junction": [
+        48.5,
+        103
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        111,
+        97
+      ],
+      "original": "assets/plants/onion/seeds.png",
+      "originalSha256": "fe3e4c817fda0045708f95289bb426df01d41313f97e1640cf2033b6cc4e0b90",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/onion/seeds.png",
+          "sha256": "761c326aaa2e615221a9a94c9ae1d85a5a0a9b30fc66dccef2f8d334b5815d37"
+        }
+      ]
+    },
+    {
+      "key": "onion/seedling",
+      "width": 144,
+      "height": 437,
+      "sourceSheet": "onion-assets.jpg",
+      "bounds": [
+        669,
+        243,
+        144,
+        437
+      ],
+      "junction": [
+        75.5,
+        267
+      ],
+      "visibleBounds": [
+        5,
+        4,
+        139,
+        432
+      ],
+      "original": "assets/plants/onion/seedling.png",
+      "originalSha256": "aac854a90c0ce4e615d6d535263b6bdfe573019440c6ab2436fdb9ea644cd73e",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/onion/seedling.png",
+          "sha256": "99f0d6a7de14923430980c849d3588d0615bf4883b5298d43546e8e0c33f9c70"
+        }
+      ]
+    },
+    {
+      "key": "onion/bulb",
+      "width": 217,
+      "height": 250,
+      "sourceSheet": "onion-assets.jpg",
+      "bounds": [
+        846,
+        369,
+        217,
+        250
+      ],
+      "junction": [
+        108,
+        61
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        212,
+        245
+      ],
+      "original": "assets/plants/onion/bulb.png",
+      "originalSha256": "ef51caa82f1fdd08d21f8240d71613f7bb50e8ad109fb81aa47bd7798583577d",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/onion/bulb.png",
+          "sha256": "250c24493113630cc3576381b130f21ca7fbbb2beb2a58ecb982b6f61cd1ff30"
+        }
+      ]
+    },
+    {
+      "key": "onion/sprouted",
+      "width": 218,
+      "height": 576,
+      "sourceSheet": "onion-assets.jpg",
+      "bounds": [
+        1106,
+        153,
+        218,
+        576
+      ],
+      "junction": [
+        104.5,
+        234
+      ],
+      "visibleBounds": [
+        4,
+        0,
+        213,
+        571
+      ],
+      "original": "assets/plants/onion/sprouted.png",
+      "originalSha256": "0b967926286a698054f1db48815b526a9668774ffed078466ca59339b9059c77",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/plants/onion/sprouted.png",
+          "sha256": "56c1b8f7a09de743283e3abd95879cd32d9bfa9ce1668cc227f1aeaeefb4d9a3"
+        }
+      ]
+    },
+    {
+      "key": "tools/scissors",
+      "width": 341,
+      "height": 291,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        73,
+        61,
+        341,
+        291
+      ],
+      "junction": [
+        191,
+        146
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        335,
+        286
+      ],
+      "original": "assets/tools/scissors.png",
+      "originalSha256": "43f3e67aadc04670586164540dfa36b1f68a4d05858ba68055e923a40b058e23",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/scissors.png",
+          "sha256": "8b4658808c8db02536df8ebb482a3e74840c53b5bd2d2a500158b030865ae438"
+        }
+      ]
+    },
+    {
+      "key": "tools/watering-can",
+      "width": 383,
+      "height": 316,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        502,
+        48,
+        383,
+        316
+      ],
+      "junction": [
+        239.5,
+        122
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        377,
+        311
+      ],
+      "original": "assets/tools/watering-can.png",
+      "originalSha256": "2deeabdc158a797d486def2a5fe770c5b0b7a3b6d3c936b77584f46159d02656",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/watering-can.png",
+          "sha256": "a90a89d1345a107e86e77821e2bed0b255f5a16a93f7d615fb712f991a345740"
+        }
+      ]
+    },
+    {
+      "key": "tools/trowel",
+      "width": 291,
+      "height": 298,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        1016,
+        58,
+        291,
+        298
+      ],
+      "junction": [
+        42,
+        292
+      ],
+      "visibleBounds": [
+        4,
+        4,
+        285,
+        293
+      ],
+      "original": "assets/tools/trowel.png",
+      "originalSha256": "c7e3df3c089c08d73efeba9e9663f5f99fc8ce857a65de32c5b50b3f24dc8c7f",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/trowel.png",
+          "sha256": "8b0ec4eb90899c41c99cf6f6d0ae225cceafae649a503e6bacf682d3e19133bf"
+        }
+      ]
+    },
+    {
+      "key": "tools/beaker",
+      "width": 229,
+      "height": 287,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        121,
+        428,
+        229,
+        287
+      ],
+      "junction": [
+        120.5,
+        282
+      ],
+      "visibleBounds": [
+        4,
+        5,
+        224,
+        282
+      ],
+      "original": "assets/tools/beaker.png",
+      "originalSha256": "b47aa3cc724151003e6fe042247b22e208247a8bca94df647a9c60a9fda3b11c",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/beaker.png",
+          "sha256": "255108b976fd48aae78010061ac9642f70284ae5e47dc5c0d403cb5fb713401e"
+        }
+      ]
+    },
+    {
+      "key": "tools/soil",
+      "width": 443,
+      "height": 229,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        480,
+        461,
+        443,
+        229
+      ],
+      "junction": [
+        253.5,
+        39
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        438,
+        224
+      ],
+      "original": "assets/tools/soil.png",
+      "originalSha256": "7e6922562e521c9c1208c96dadbc2285575c838e80f6bff87c76e04eb392de3a",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/soil.png",
+          "sha256": "0d3dd6d63de6484f4ae01a20a5e500bfc36a16c00788410788cc3acb3b28d245"
+        }
+      ]
+    },
+    {
+      "key": "tools/pot",
+      "width": 267,
+      "height": 284,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        1024,
+        431,
+        267,
+        284
+      ],
+      "junction": [
+        134.5,
+        69
+      ],
+      "visibleBounds": [
+        5,
+        5,
+        262,
+        279
+      ],
+      "original": "assets/tools/pot.png",
+      "originalSha256": "c78f9f1cb3876bd7c7cf896d06ca52e5bc204027b05e8c589b6540b4de388eb6",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/pot.png",
+          "sha256": "ca1fda21b8dda499fadc888ef84bcd4c4ccd5855aaea98527f2aea4c806632a6"
+        }
+      ]
+    },
+    {
+      "key": "tools/scissors-upper",
+      "width": 341,
+      "height": 291,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        73,
+        61,
+        341,
+        291
+      ],
+      "junction": [
+        192.5,
+        146
+      ],
+      "visibleBounds": [
+        8,
+        5,
+        335,
+        146
+      ],
+      "original": "assets/tools/scissors-upper.png",
+      "originalSha256": "2e06ea7b434fbdcf6462adc0dc2d080b6979460cb66abf4ceb153e41379b32ba",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/scissors-upper.png",
+          "sha256": "8b32c24e5ba8fe479179b27b58445f8d27f933cf4e6187cf8f6fcbd5bfb0527c"
+        }
+      ]
+    },
+    {
+      "key": "tools/scissors-lower",
+      "width": 341,
+      "height": 291,
+      "sourceSheet": "plant-lab-tools.jpg",
+      "bounds": [
+        73,
+        61,
+        341,
+        291
+      ],
+      "junction": [
+        191,
+        146
+      ],
+      "visibleBounds": [
+        6,
+        146,
+        335,
+        286
+      ],
+      "original": "assets/tools/scissors-lower.png",
+      "originalSha256": "009b1288d9cd1f8400046b42ab4c7fc2824e4717ded593f5b4049a4b53125e14",
+      "roles": [
+        {
+          "role": "main",
+          "path": "assets/refined/tools/scissors-lower.png",
+          "sha256": "8c4d5a963da193b9c9fa4d263db4119b2edd96a0b87e5de858a6b75948287f34"
+        }
+      ]
+    }
+  ]
+}

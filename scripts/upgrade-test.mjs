@@ -1,0 +1,25 @@
+import {chromium} from './browser-driver.mjs';
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+import {writeFile} from 'node:fs/promises';
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe'}),page=await browser.newPage({viewport:{width:1366,height:768}}),checks=[],errors=[];
+const check=(v,m)=>{if(!v)throw Error(m);checks.push(m);};
+page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});page.on('requestfailed',r=>errors.push(r.url()));
+await page.addInitScript(()=>{window.audioEvents=[];const original=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){audioEvents.push({src:this.src,position:window.PlantLab?.engine.state.position});return original.call(this);};});
+await page.clock.install();await page.goto(pathToFileURL(resolve('index.html')).href);await page.locator('[data-method="seeds"]').waitFor();
+const decoded=await page.evaluate(async()=>Promise.all(Object.entries(PlantLab.assets).map(([name,a])=>new Promise(resolve=>{const im=new Image();im.onload=()=>resolve({name,ok:im.naturalWidth===a.width&&im.naturalHeight===a.height});im.onerror=()=>resolve({name,ok:false});im.src=a.src;}))));
+check(decoded.length===55&&decoded.every(x=>x.ok),'all 55 transparent asset files decode at their registered dimensions under file:///');
+check(await page.evaluate(()=>Object.values(PlantLab.assets).every(a=>!a.src.startsWith('/')&&!a.src.startsWith('http'))),'all sprite paths are deployment-prefix relative');
+check(await page.locator('.scene-board').evaluate(el=>getComputedStyle(el).backgroundImage.includes('greenhouse.jpg')),'greenhouse confined to experiment board');
+check(await page.evaluate(()=>PlantLab.audio.background.paused),'music waits for first user gesture');
+await page.locator('[data-method="cuttings"]').click();await page.waitForTimeout(250);check(await page.evaluate(()=>!PlantLab.audio.background.paused),'first gesture unlocks the single background track');
+await page.locator('[data-action="part"][aria-disabled="false"]').click();await page.clock.runFor(1250);
+check(await page.evaluate(()=>audioEvents.some(e=>e.src.endsWith('/scissors.wav')&&e.position>.45&&e.position<.65)),'cut sound is triggered when 3D scissors close');
+await page.locator('#soundToggle').click();check(await page.evaluate(()=>!PlantLab.audio.enabled&&PlantLab.audio.background.paused),'mute immediately stops background audio');
+const played=await page.evaluate(()=>audioEvents.length);await page.clock.runFor(3000);check(await page.evaluate(()=>audioEvents.length)===played,'muted animation does not start new sounds');
+await page.locator('#soundToggle').click();check(await page.evaluate(()=>PlantLab.audio.enabled&&!PlantLab.audio.background.paused),'sound switch restores audio after user interaction');
+await page.locator('[data-mode="auto"]').click();await page.locator('[data-command="play"]').click();await page.clock.runFor(700);await page.locator('[data-command="cancel"]').click();await page.clock.runFor(2000);check(await page.evaluate(()=>PlantLab.engine.state.position===0&&!PlantLab.engine.state.hasStarted),'cancel clears current animation');
+await page.locator('[data-tab="1"]').click();for(const plant of ['waterSpinach','onion','hibiscus']){await page.locator(`[data-plant="${plant}"]`).click();await page.evaluate(()=>{PlantLab.engine.state.position=6.5;PlantLab.engine.state.stage=7;PlantLab.engine.dispatch('language','en');});await page.screenshot({path:`test-results/3d-compare-${plant}.png`,fullPage:true});check(await page.locator('.plant-photo').count()>1,'both comparison lanes use 3D plant layers '+plant);}
+await writeFile('test-results/iframe-preview.html','<iframe src="../index.html" allow="autoplay; fullscreen" allowfullscreen style="width:100%;height:900px;border:0"></iframe>');
+const iframePage=await browser.newPage();await iframePage.goto(pathToFileURL(resolve('test-results/iframe-preview.html')).href);const frame=iframePage.frameLocator('iframe');await frame.locator('[data-method="seeds"]').waitFor();check(await frame.locator('#tabs button').count()===2,'file preview works in an iframe');await frame.locator('[data-language="zh"]').click();check(await frame.locator('#title').textContent()==='植物繁殖实验室','iframe language controls work');await iframePage.close();
+check(errors.length===0,'no upgrade console, runtime or resource failures');await writeFile('test-results/upgrade-results.json',JSON.stringify({checks,errors},null,2));console.log(`${checks.length} asset, audio, iframe and upgrade checks passed.`);await browser.close();

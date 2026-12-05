@@ -1,0 +1,5 @@
+.tools/
+.reference/
+test-results/
+dist/
+node_modules/

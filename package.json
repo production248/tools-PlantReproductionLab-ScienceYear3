@@ -1,0 +1,1 @@
+{"name":"tools-plantreproductionlab-scienceyear3","private":true,"type":"module","scripts":{"preview":"node scripts/preview-server.mjs","build":"node scripts/package.mjs","test":"node scripts/package.mjs && node scripts/test.mjs && node scripts/browser-test.mjs && node scripts/file-touch-test.mjs","test:preview-auth":"node scripts/preview-auth-test.mjs"}}
